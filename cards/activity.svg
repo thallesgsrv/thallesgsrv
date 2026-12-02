@@ -23,7 +23,7 @@
 <text x="440.0" y="22" text-anchor="middle" fill="#8b949e" font-size="12">thallesgsrv@github: ~$ ./stats.sh</text>
 <g class="pop" style="animation-delay:0.10s"><rect x="36.0" y="58" width="261.3" height="84" rx="9" fill="#0d1117" stroke="#30363d"/>
 <text x="54.0" y="84.0" fill="#8b949e" font-size="12" font-weight="400" text-anchor="start">streak atual</text>
-<text x="54.0" y="122.0" fill="#39d353" font-size="34" font-weight="700" text-anchor="start">0</text>
+<text x="54.0" y="122.0" fill="#39d353" font-size="34" font-weight="700" text-anchor="start">1</text>
 <text x="84.4" y="122.0" fill="#8b949e" font-size="12" font-weight="400" text-anchor="start">dias</text>
 </g>
 <g class="pop" style="animation-delay:0.17s"><rect x="309.3" y="58" width="261.3" height="84" rx="9" fill="#0d1117" stroke="#30363d"/>
@@ -33,13 +33,13 @@
 </g>
 <g class="pop" style="animation-delay:0.24s"><rect x="582.7" y="58" width="261.3" height="84" rx="9" fill="#0d1117" stroke="#30363d"/>
 <text x="600.7" y="84.0" fill="#8b949e" font-size="12" font-weight="400" text-anchor="start">contribuições</text>
-<text x="600.7" y="122.0" fill="#39d353" font-size="34" font-weight="700" text-anchor="start">634</text>
+<text x="600.7" y="122.0" fill="#39d353" font-size="34" font-weight="700" text-anchor="start">636</text>
 <text x="671.9" y="122.0" fill="#8b949e" font-size="12" font-weight="400" text-anchor="start">no ano</text>
 </g>
 <g class="pop" style="animation-delay:0.31s"><rect x="36.0" y="154" width="261.3" height="84" rx="9" fill="#0d1117" stroke="#30363d"/>
 <text x="54.0" y="180.0" fill="#8b949e" font-size="12" font-weight="400" text-anchor="start">dias ativos</text>
-<text x="54.0" y="218.0" fill="#39d353" font-size="34" font-weight="700" text-anchor="start">83</text>
-<text x="104.8" y="218.0" fill="#8b949e" font-size="12" font-weight="400" text-anchor="start">de 366</text>
+<text x="54.0" y="218.0" fill="#39d353" font-size="34" font-weight="700" text-anchor="start">84</text>
+<text x="104.8" y="218.0" fill="#8b949e" font-size="12" font-weight="400" text-anchor="start">de 368</text>
 </g>
 <g class="pop" style="animation-delay:0.38s"><rect x="309.3" y="154" width="261.3" height="84" rx="9" fill="#0d1117" stroke="#30363d"/>
 <text x="327.3" y="180.0" fill="#8b949e" font-size="12" font-weight="400" text-anchor="start">melhor dia</text>
@@ -54,42 +54,42 @@
 <text x="36.0" y="274.0" fill="#8b949e" font-size="12" font-weight="400" text-anchor="start">contribuições por mês</text>
 <rect class="gy" style="animation-delay:0.30s" x="44.0" y="387.0" width="51.3" height="3.0" rx="3" fill="#39d353" opacity="0.50"/>
 <text class="fade" style="animation-delay:0.90s" x="69.7" y="381.0" fill="#8b949e" font-size="11" font-weight="400" text-anchor="middle">0</text>
-<text x="69.7" y="407.0" fill="#8b949e" font-size="11" font-weight="400" text-anchor="middle">dez</text>
+<text x="69.7" y="407.0" fill="#8b949e" font-size="11" font-weight="400" text-anchor="middle">jan</text>
 <rect class="gy" style="animation-delay:0.35s" x="111.3" y="387.0" width="51.3" height="3.0" rx="3" fill="#39d353" opacity="0.50"/>
 <text class="fade" style="animation-delay:0.95s" x="137.0" y="381.0" fill="#8b949e" font-size="11" font-weight="400" text-anchor="middle">0</text>
-<text x="137.0" y="407.0" fill="#8b949e" font-size="11" font-weight="400" text-anchor="middle">jan</text>
-<rect class="gy" style="animation-delay:0.40s" x="178.7" y="387.0" width="51.3" height="3.0" rx="3" fill="#39d353" opacity="0.50"/>
-<text class="fade" style="animation-delay:1.00s" x="204.3" y="381.0" fill="#8b949e" font-size="11" font-weight="400" text-anchor="middle">0</text>
-<text x="204.3" y="407.0" fill="#8b949e" font-size="11" font-weight="400" text-anchor="middle">fev</text>
-<rect class="gy" style="animation-delay:0.45s" x="246.0" y="376.9" width="51.3" height="13.1" rx="3" fill="#39d353" opacity="0.58"/>
-<text class="fade" style="animation-delay:1.05s" x="271.7" y="370.9" fill="#8b949e" font-size="11" font-weight="400" text-anchor="middle">31</text>
-<text x="271.7" y="407.0" fill="#8b949e" font-size="11" font-weight="400" text-anchor="middle">mar</text>
-<rect class="gy" style="animation-delay:0.50s" x="313.3" y="369.8" width="51.3" height="20.2" rx="3" fill="#39d353" opacity="0.63"/>
-<text class="fade" style="animation-delay:1.10s" x="339.0" y="363.8" fill="#8b949e" font-size="11" font-weight="400" text-anchor="middle">48</text>
-<text x="339.0" y="407.0" fill="#8b949e" font-size="11" font-weight="400" text-anchor="middle">abr</text>
-<rect class="gy" style="animation-delay:0.55s" x="380.7" y="387.0" width="51.3" height="3.0" rx="3" fill="#39d353" opacity="0.52"/>
-<text class="fade" style="animation-delay:1.15s" x="406.3" y="381.0" fill="#8b949e" font-size="11" font-weight="400" text-anchor="middle">7</text>
-<text x="406.3" y="407.0" fill="#8b949e" font-size="11" font-weight="400" text-anchor="middle">mai</text>
-<rect class="gy" style="animation-delay:0.60s" x="448.0" y="387.0" width="51.3" height="3.0" rx="3" fill="#39d353" opacity="0.51"/>
-<text class="fade" style="animation-delay:1.20s" x="473.7" y="381.0" fill="#8b949e" font-size="11" font-weight="400" text-anchor="middle">4</text>
-<text x="473.7" y="407.0" fill="#8b949e" font-size="11" font-weight="400" text-anchor="middle">jun</text>
-<rect class="gy" style="animation-delay:0.65s" x="515.3" y="384.5" width="51.3" height="5.5" rx="3" fill="#39d353" opacity="0.53"/>
-<text class="fade" style="animation-delay:1.25s" x="541.0" y="378.5" fill="#8b949e" font-size="11" font-weight="400" text-anchor="middle">13</text>
-<text x="541.0" y="407.0" fill="#8b949e" font-size="11" font-weight="400" text-anchor="middle">jul</text>
-<rect class="gy" style="animation-delay:0.70s" x="582.7" y="359.7" width="51.3" height="30.3" rx="3" fill="#39d353" opacity="0.69"/>
-<text class="fade" style="animation-delay:1.30s" x="608.3" y="353.7" fill="#8b949e" font-size="11" font-weight="400" text-anchor="middle">72</text>
-<text x="608.3" y="407.0" fill="#8b949e" font-size="11" font-weight="400" text-anchor="middle">ago</text>
-<rect class="gy" style="animation-delay:0.75s" x="650.0" y="351.3" width="51.3" height="38.7" rx="3" fill="#39d353" opacity="0.74"/>
-<text class="fade" style="animation-delay:1.35s" x="675.7" y="345.3" fill="#8b949e" font-size="11" font-weight="400" text-anchor="middle">92</text>
-<text x="675.7" y="407.0" fill="#8b949e" font-size="11" font-weight="400" text-anchor="middle">set</text>
-<rect class="gy" style="animation-delay:0.80s" x="717.3" y="310.0" width="51.3" height="80.0" rx="3" fill="#39d353" opacity="1.00"/>
-<text class="fade" style="animation-delay:1.40s" x="743.0" y="304.0" fill="#c9d1d9" font-size="11" font-weight="700" text-anchor="middle">190</text>
-<text x="743.0" y="407.0" fill="#8b949e" font-size="11" font-weight="400" text-anchor="middle">out</text>
-<rect class="gy" style="animation-delay:0.85s" x="784.7" y="315.5" width="51.3" height="74.5" rx="3" fill="#39d353" opacity="0.97"/>
-<text class="fade" style="animation-delay:1.45s" x="810.3" y="309.5" fill="#8b949e" font-size="11" font-weight="400" text-anchor="middle">177</text>
-<text x="810.3" y="407.0" fill="#8b949e" font-size="11" font-weight="400" text-anchor="middle">nov</text>
+<text x="137.0" y="407.0" fill="#8b949e" font-size="11" font-weight="400" text-anchor="middle">fev</text>
+<rect class="gy" style="animation-delay:0.40s" x="178.7" y="376.9" width="51.3" height="13.1" rx="3" fill="#39d353" opacity="0.58"/>
+<text class="fade" style="animation-delay:1.00s" x="204.3" y="370.9" fill="#8b949e" font-size="11" font-weight="400" text-anchor="middle">31</text>
+<text x="204.3" y="407.0" fill="#8b949e" font-size="11" font-weight="400" text-anchor="middle">mar</text>
+<rect class="gy" style="animation-delay:0.45s" x="246.0" y="369.8" width="51.3" height="20.2" rx="3" fill="#39d353" opacity="0.63"/>
+<text class="fade" style="animation-delay:1.05s" x="271.7" y="363.8" fill="#8b949e" font-size="11" font-weight="400" text-anchor="middle">48</text>
+<text x="271.7" y="407.0" fill="#8b949e" font-size="11" font-weight="400" text-anchor="middle">abr</text>
+<rect class="gy" style="animation-delay:0.50s" x="313.3" y="387.0" width="51.3" height="3.0" rx="3" fill="#39d353" opacity="0.52"/>
+<text class="fade" style="animation-delay:1.10s" x="339.0" y="381.0" fill="#8b949e" font-size="11" font-weight="400" text-anchor="middle">7</text>
+<text x="339.0" y="407.0" fill="#8b949e" font-size="11" font-weight="400" text-anchor="middle">mai</text>
+<rect class="gy" style="animation-delay:0.55s" x="380.7" y="387.0" width="51.3" height="3.0" rx="3" fill="#39d353" opacity="0.51"/>
+<text class="fade" style="animation-delay:1.15s" x="406.3" y="381.0" fill="#8b949e" font-size="11" font-weight="400" text-anchor="middle">4</text>
+<text x="406.3" y="407.0" fill="#8b949e" font-size="11" font-weight="400" text-anchor="middle">jun</text>
+<rect class="gy" style="animation-delay:0.60s" x="448.0" y="384.5" width="51.3" height="5.5" rx="3" fill="#39d353" opacity="0.53"/>
+<text class="fade" style="animation-delay:1.20s" x="473.7" y="378.5" fill="#8b949e" font-size="11" font-weight="400" text-anchor="middle">13</text>
+<text x="473.7" y="407.0" fill="#8b949e" font-size="11" font-weight="400" text-anchor="middle">jul</text>
+<rect class="gy" style="animation-delay:0.65s" x="515.3" y="359.7" width="51.3" height="30.3" rx="3" fill="#39d353" opacity="0.69"/>
+<text class="fade" style="animation-delay:1.25s" x="541.0" y="353.7" fill="#8b949e" font-size="11" font-weight="400" text-anchor="middle">72</text>
+<text x="541.0" y="407.0" fill="#8b949e" font-size="11" font-weight="400" text-anchor="middle">ago</text>
+<rect class="gy" style="animation-delay:0.70s" x="582.7" y="351.3" width="51.3" height="38.7" rx="3" fill="#39d353" opacity="0.74"/>
+<text class="fade" style="animation-delay:1.30s" x="608.3" y="345.3" fill="#8b949e" font-size="11" font-weight="400" text-anchor="middle">92</text>
+<text x="608.3" y="407.0" fill="#8b949e" font-size="11" font-weight="400" text-anchor="middle">set</text>
+<rect class="gy" style="animation-delay:0.75s" x="650.0" y="310.0" width="51.3" height="80.0" rx="3" fill="#39d353" opacity="1.00"/>
+<text class="fade" style="animation-delay:1.35s" x="675.7" y="304.0" fill="#c9d1d9" font-size="11" font-weight="700" text-anchor="middle">190</text>
+<text x="675.7" y="407.0" fill="#8b949e" font-size="11" font-weight="400" text-anchor="middle">out</text>
+<rect class="gy" style="animation-delay:0.80s" x="717.3" y="315.5" width="51.3" height="74.5" rx="3" fill="#39d353" opacity="0.97"/>
+<text class="fade" style="animation-delay:1.40s" x="743.0" y="309.5" fill="#8b949e" font-size="11" font-weight="400" text-anchor="middle">177</text>
+<text x="743.0" y="407.0" fill="#8b949e" font-size="11" font-weight="400" text-anchor="middle">nov</text>
+<rect class="gy" style="animation-delay:0.85s" x="784.7" y="387.0" width="51.3" height="3.0" rx="3" fill="#39d353" opacity="0.51"/>
+<text class="fade" style="animation-delay:1.45s" x="810.3" y="381.0" fill="#8b949e" font-size="11" font-weight="400" text-anchor="middle">2</text>
+<text x="810.3" y="407.0" fill="#8b949e" font-size="11" font-weight="400" text-anchor="middle">dez</text>
 <line x1="36" y1="418" x2="844" y2="418" stroke="#30363d"/>
 <text x="36" y="442" font-size="14"><tspan fill="#7ee787" font-weight="600">thallesgsrv@github</tspan><tspan fill="#8b949e"> ~ </tspan><tspan fill="#c9d1d9">$ </tspan><tspan class="cur"> _</tspan></text>
-<text x="844.0" y="442.0" fill="#8b949e" font-size="11" font-weight="400" text-anchor="end">atualizado em 30/11/2026 15:51 (BRT)</text>
+<text x="844.0" y="442.0" fill="#8b949e" font-size="11" font-weight="400" text-anchor="end">atualizado em 01/12/2026 22:50 (BRT)</text>
 </g>
 </svg>
